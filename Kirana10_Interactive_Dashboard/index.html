@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#101a2b" />
+  <meta name="description" content="Kirana10 executive analytics dashboard for the Hack4Hack Analytics Challenge 2026." />
+  <title>Kirana10 | Business Intelligence</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand-lockup">
+        <div class="brand-mark"><span>K</span><i></i></div>
+        <div class="brand-copy"><strong>kirana<span>10</span></strong><small>BUSINESS INTELLIGENCE</small></div>
+      </div>
+
+      <div class="nav-group-label">WORKSPACE</div>
+      <nav class="primary-nav" aria-label="Dashboard sections">
+        <button class="nav-item active" data-page="overview"><span class="nav-icon">◫</span><span>Executive overview</span><span class="nav-arrow">›</span></button>
+        <button class="nav-item" data-page="economics"><span class="nav-icon">◈</span><span>Unit economics</span><span class="nav-arrow">›</span></button>
+        <button class="nav-item" data-page="growth"><span class="nav-icon">↗</span><span>Growth & marketing</span><span class="nav-arrow">›</span></button>
+        <button class="nav-item" data-page="operations"><span class="nav-icon">⌁</span><span>Operations & risk</span><span class="nav-arrow">›</span></button>
+        <button class="nav-item" data-page="actions"><span class="nav-icon">◎</span><span>90-day action plan</span><span class="nav-arrow">›</span></button>
+        <button class="nav-item" data-page="methodology"><span class="nav-icon">≋</span><span>Data & methodology</span><span class="nav-arrow">›</span></button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="case-chip"><span class="case-chip-dot"></span><div><strong>Round 1 · Kirana10 case</strong><small>1 Apr – 30 Nov 2026</small></div></div>
+        <div class="sidebar-footnote">Fictional challenge dataset<br/>Aggregated analytical outputs</div>
+        <div class="sidebar-credit"><span>PREPARED BY</span><strong>Sharvin Ambhure</strong></div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="mobile-menu" id="mobile-menu" aria-label="Open navigation">☰</button>
+          <div><div class="eyebrow">ANALYTICS / KIRANA10</div><div class="topbar-title" id="topbar-title">Executive overview</div></div>
+        </div>
+        <div class="topbar-tools">
+          <label class="filter-control"><span>PERIOD</span><select id="period-filter" aria-label="Filter reporting period"><option value="all">All months</option><option value="apr-jun">Apr – Jun</option><option value="jul-sep">Jul – Sep</option><option value="oct-nov">Oct – Nov</option></select></label>
+          <label class="filter-control"><span>CITY</span><select id="city-filter" aria-label="Filter city"><option value="All cities">All cities</option><option>Bengaluru</option><option>Delhi</option><option>Hyderabad</option><option>Jaipur</option><option>Lucknow</option><option>Mumbai</option><option>Pune</option></select></label>
+          <div class="live-indicator"><span></span> ANALYSIS DATA</div>
+        </div>
+      </header>
+
+      <div class="content-wrap">
+        <div id="page-content" aria-live="polite"><div class="loading-state"><div class="loader"></div><p>Loading Kirana10 analysis…</p></div></div>
+      </div>
+      <footer class="page-footer"><span>KIRANA10 · ANALYTICS CHALLENGE 2026</span><span>Fictional case dataset · INR · IST (UTC+05:30)</span></footer>
+    </main>
+  </div>
+  <div class="mobile-scrim" id="mobile-scrim"></div>
+  <script src="./app.js"></script>
+</body>
+</html>

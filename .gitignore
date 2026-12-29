@@ -1,0 +1,20 @@
+# Official challenge dataset — do not commit
+Kirana10_Round1_Dataset.zip
+
+# Generated analysis outputs
+kirana10_round1_outputs/
+
+# Python bytecode and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
